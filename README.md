@@ -1,5 +1,4 @@
-# Hackon
-Drone Delivery Management
+# Drone Delivery Management
 
 ## Problem Statement
 In the entire supply chain, the final leg of the delivery- last-mile delivery is the biggest cost driver that accounts for 30% of the supply chain costs. It is also one of the most labour-intensive and time-consuming part of a delivery network.
@@ -44,10 +43,3 @@ python manage.py createsuperuser
 ```
 python manage.py runserver
 ```
-<a href="https://enigmatic-inlet-90208.herokuapp.com/" target="_blank">Heroku Deployment</a>
-## Contributors
-* [Vedant Kohad](https://github.com/kohadved)
-* [Yash Mantri](https://github.com/yashm1)
-* [Vishwesh Pillai](https://github.com/theViz343)
-* [Shraddha Bhagawat](https://github.com/shraddhab29)
-* [Diplesh Mankape](https://github.com/dips4982)
